@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MicroLearn Junín - Plataforma de Microlearning Adaptativo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- Barra de navegación -->
+    <header class="header">
+        <div class="container">
+            <div class="header__content">
+                <div class="logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <h1>MicroLearn Junín</h1>
+                        <span class="logo__subtitle">Plataforma de Microlearning Adaptativo</span>
+                    </div>
+                </div>
+                
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="#" class="nav__link nav__link--active" data-section="inicio">Inicio</a></li>
+                        <li class="nav__item"><a href="#servicios" class="nav__link" data-section="servicios">Servicios</a></li>
+                        <li class="nav__item"><a href="#nosotros" class="nav__link" data-section="nosotros">Nosotros</a></li>
+                        <li class="nav__item"><a href="#testimonios" class="nav__link" data-section="testimonios">Testimonios</a></li>
+                        <li class="nav__item"><a href="#contacto" class="nav__link" data-section="contacto">Contacto</a></li>
+                        <li class="nav__item">
+                            <a href="#" class="btn btn--primary" id="btn-login">
+                                <span id="login-text">Iniciar Sesión</span> 
+                                <i class="fas fa-sign-in-alt"></i>
+                            </a>
+                        </li>
+                    </ul>   
+                </nav>
+                
+                <!-- Menú móvil -->
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            <div class="hero__content">
+                <div class="hero__text">
+                    <h2 class="hero__title">Mejora tus habilidades digitales con microlearning adaptativo</h2>
+                    <p class="hero__description">Plataforma inteligente que evalúa tu nivel digital y crea rutas de aprendizaje personalizadas con IA para la región Junín.</p>
+                    <div class="hero__buttons">
+                        <button class="btn btn--primary" id="btn-diagnostico">Realizar Diagnóstico</button>
+                        <button class="btn btn--secondary" id="btn-registro">Registrarse</button>
+                    </div>
+                </div>
+                <div class="hero__image">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Estudiantes aprendiendo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="services">
+        <div class="container">
+            <h2 class="section-title">Nuestros Servicios</h2>
+            <div class="services__grid">
+                <div class="card">
+                    <div class="card__icon">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <h3 class="card__title">Diagnóstico Digital</h3>
+                    <p class="card__description">Evalúa tu nivel actual de habilidades digitales con nuestro test adaptativo.</p>
+                    <button class="card__action" data-service="diagnostico">Comenzar</button>
+                </div>
+                <div class="card">
+                    <div class="card__icon">
+                        <i class="fas fa-route"></i>
+                    </div>
+                    <h3 class="card__title">Rutas Personalizadas</h3>
+                    <p class="card__description">Recibe una ruta de aprendizaje personalizada por IA según tus resultados.</p>
+                    <button class="card__action" data-service="rutas">Ver más</button>
+                </div>
+                <div class="card">
+                    <div class="card__icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="card__title">Seguimiento de Progreso</h3>
+                    <p class="card__description">Monitorea tu avance con métricas detalladas y recomendaciones adaptativas.</p>
+                    <button class="card__action" data-service="seguimiento">Explorar</button>
+                </div>
+                <div class="card">
+                    <div class="card__icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3 class="card__title">Recomendaciones IA</h3>
+                    <p class="card__description">Sugerencias inteligentes de módulos basadas en tu progreso y objetivos.</p>
+                    <button class="card__action" data-service="recomendaciones">Descubrir</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nosotros -->
+    <section id="nosotros" class="about">
+        <div class="container">
+            <div class="about__content">
+                <div class="about__image">
+                    <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" alt="Equipo MicroLearn Junín">
+                </div>
+                <div class="about__text">
+                    <h2 class="section-title">Quiénes Somos</h2>
+                    <p>MicroLearn Junín es una plataforma educativa adaptativa que utiliza inteligencia artificial para mejorar las habilidades digitales de la población de la región Junín.</p>
+                    <p>Nuestro sistema combina microlearning con algoritmos de IA que personalizan la experiencia educativa según el nivel, ritmo y objetivos de cada usuario.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <h3 class="stat__number">2,500+</h3>
+                            <p class="stat__label">Usuarios registrados</p>
+                        </div>
+                        <div class="stat">
+                            <h3 class="stat__number">150+</h3>
+                            <p class="stat__label">Módulos disponibles</p>
+                        </div>
+                        <div class="stat">
+                            <h3 class="stat__number">94%</h3>
+                            <p class="stat__label">Satisfacción de usuarios</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section id="testimonios" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Testimonios</h2>
+            <div class="testimonials__grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-card__content">
+                        <i class="fas fa-quote-left"></i>
+                        <p class="testimonial-card__text">La plataforma me ayudó a mejorar mis habilidades digitales para mi negocio. Las rutas personalizadas son perfectas para mi ritmo.</p>
+                    </div>
+                    <div class="testimonial-card__author">
+                        <img src="https://randomuser.me/api/portraits/women/42.jpg" alt="Ana López">
+                        <div>
+                            <h4 class="testimonial-card__name">Ana López</h4>
+                            <span class="testimonial-card__location">Emprendedora - Huancayo</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-card__content">
+                        <i class="fas fa-quote-left"></i>
+                        <p class="testimonial-card__text">Como docente, he recomendado esta plataforma a mis estudiantes. El diagnóstico inicial es muy preciso y útil.</p>
+                    </div>
+                    <div class="testimonial-card__author">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Miguel Torres">
+                        <div>
+                            <h4 class="testimonial-card__name">Miguel Torres</h4>
+                            <span class="testimonial-card__location">Docente - Jauja</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-card__content">
+                        <i class="fas fa-quote-left"></i>
+                        <p class="testimonial-card__text">Los módulos cortos y específicos me permiten aprender en mis tiempos libres. ¡He mejorado mucho en solo 3 semanas!</p>
+                    </div>
+                    <div class="testimonial-card__author">
+                        <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Carmen Rojas">
+                        <div>
+                            <h4 class="testimonial-card__name">Carmen Rojas</h4>
+                            <span class="testimonial-card__location">Estudiante - Tarma</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta__content">
+                <h2 class="cta__title">¿Listo para mejorar tus habilidades digitales?</h2>
+                <p class="cta__description">Regístrate ahora y recibe tu diagnóstico gratuito con ruta de aprendizaje personalizada.</p>
+                <button class="btn btn--primary" id="btn-cta-registro">Comenzar ahora</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contáctanos</h2>
+            <div class="contact__content">
+                <div class="contact__info">
+                    <div class="contact__item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Dirección</h3>
+                            <p>Av. Ferrocarril 1980, Huancayo, Junín</p>
+                        </div>
+                    </div>
+                    <div class="contact__item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h3>Teléfono</h3>
+                            <p>(064) 481430</p>
+                        </div>
+                    </div>
+                    <div class="contact__item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>contacto@microlearnjunin.pe</p>
+                        </div>
+                    </div>
+                    <div class="contact__social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="contact__form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="nombre" placeholder="Nombre completo" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Correo electrónico" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="asunto" placeholder="Asunto">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="mensaje" placeholder="Mensaje" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary">Enviar mensaje</button>
+                    </form>
+                    <!-- Mensaje de confirmación (oculto inicialmente) -->
+                    <div id="confirmationMessage" class="confirmation-message">
+                        <i class="fas fa-check-circle"></i>
+                        <p>¡Mensaje enviado correctamente!</p>
+                    </div>
+                </div>
+            </div>  
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__column">
+                    <div class="logo">
+                        <i class="fas fa-graduation-cap"></i>
+                        <div>
+                            <h3>MicroLearn Junín</h3>
+                        </div>
+                    </div>
+                    <p class="footer__description">Plataforma de microlearning adaptativo para mejorar habilidades digitales en la región Junín.</p>
+                    <div class="footer__social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer__column">
+                    <h3>Enlaces</h3>
+                    <ul class="footer__links">
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#nosotros">Nosotros</a></li>
+                        <li><a href="#testimonios">Testimonios</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h3>Servicios</h3>
+                    <ul class="footer__links">
+                        <li><a href="#" data-service="diagnostico">Diagnóstico Digital</a></li>
+                        <li><a href="#" data-service="rutas">Rutas Personalizadas</a></li>
+                        <li><a href="#" data-service="seguimiento">Seguimiento</a></li>
+                        <li><a href="#" data-service="recomendaciones">Recomendaciones IA</a></li>
+                    </ul>
+                </div>
+                <div class="footer__column">
+                    <h3>Contacto</h3>
+                    <ul class="footer__contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Av. Ferrocarril 1980, Huancayo</li>
+                        <li><i class="fas fa-phone-alt"></i> (064) 481430</li>
+                        <li><i class="fas fa-envelope"></i> contacto@microlearnjunin.pe</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2025 MicroLearn Junín. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modales -->
+    <div id="modal-login" class="modal">
+        <div class="modal__content">
+            <span class="modal__close">&times;</span>
+            <h2 class="modal__title">Iniciar Sesión</h2>
+            <form id="loginForm" class="modal__form">
+                <div class="form-group">
+                    <input type="email" id="login-email" placeholder="Correo electrónico" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" id="login-password" placeholder="Contraseña" required>
+                </div>
+                <button type="submit" class="btn btn--primary btn--full">Ingresar</button>
+            </form>
+            <p class="modal__footer">¿No tienes cuenta? <a href="#" id="link-registro">Regístrate aquí</a></p>
+        </div>
+    </div>
+
+    <div id="modal-registro" class="modal">
+        <div class="modal__content">
+            <span class="modal__close">&times;</span>
+            <h2 class="modal__title">Crear Cuenta</h2>
+            <form id="registroForm" class="modal__form">
+                <div class="form-group">
+                    <input type="text" id="registro-nombre" placeholder="Nombre completo" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="registro-email" placeholder="Correo electrónico" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" id="registro-password" placeholder="Contraseña" required>
+                </div>
+                <div class="form-group">
+                    <input type="password" id="registro-confirmar" placeholder="Confirmar contraseña" required>
+                </div>
+                <button type="submit" class="btn btn--primary btn--full">Registrarse</button>
+            </form>
+            <p class="modal__footer">¿Ya tienes cuenta? <a href="#" id="link-login">Inicia sesión aquí</a></p>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>

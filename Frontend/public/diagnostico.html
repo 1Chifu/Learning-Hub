@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diagnóstico Digital | MicroLearn Junín</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="diagnostico.css">
+</head>
+<body class="diagnostico-page">
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__content">
+                <a href="dashboard.html" class="logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <h1>MicroLearn Junín</h1>
+                        <span class="logo__subtitle">Diagnóstico Digital</span>
+                    </div>
+                </a>
+                
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="dashboard.html" class="nav__link">Volver al Dashboard</a></li>
+                        <li class="nav__item"><a href="modulos.html" class="btn btn--secondary">Explorar Módulos</a></li>
+                    </ul>   
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Progreso del Diagnóstico -->
+    <div class="diagnostico-progress">
+        <div class="container">
+            <div class="progress-header">
+                <h2>Diagnóstico de Habilidades Digitales</h2>
+                <p>Evalúa tu nivel actual para recibir una ruta de aprendizaje personalizada</p>
+            </div>
+            <div class="progress-indicators">
+                <div class="progress-item active">
+                    <span class="progress-number">1</span>
+                    <span class="progress-label">Habilidades Básicas</span>
+                </div>
+                <div class="progress-item">
+                    <span class="progress-number">2</span>
+                    <span class="progress-label">Herramientas Digitales</span>
+                </div>
+                <div class="progress-item">
+                    <span class="progress-number">3</span>
+                    <span class="progress-label">Seguridad & Comercio</span>
+                </div>
+                <div class="progress-item">
+                    <span class="progress-number">4</span>
+                    <span class="progress-label">Resultados</span>
+                </div>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-bar__fill" id="globalProgress" style="width: 25%"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contenido Principal -->
+    <main class="diagnostico-main">
+        <div class="container">
+            <!-- Paso 1: Habilidades Básicas -->
+            <section class="diagnostico-step active" id="step1">
+                <div class="step-header">
+                    <h3>Paso 1: Habilidades Digitales Básicas</h3>
+                    <p>Evalúa tu familiaridad con conceptos y herramientas digitales fundamentales</p>
+                </div>
+
+                <form class="diagnostico-form" id="formStep1">
+                    <!-- Pregunta 1 -->
+                    <div class="pregunta-card">
+                        <div class="pregunta-header">
+                            <span class="pregunta-number">1</span>
+                            <h4>¿Con qué frecuencia usas internet?</h4>
+                        </div>
+                        <div class="opciones-grid">
+                            <label class="opcion-radio">
+                                <input type="radio" name="p1" value="1" required>
+                                <span class="radio-custom"></span>
+                                <span class="opcion-text">
+                                    <strong>Diariamente</strong>
+                                    <span>Varias veces al día para trabajo y vida personal</span>
+                                </span>
+                            </label>
+                            <label class="opcion-radio">
+                                <input type="radio" name="p1" value="2">
+                                <span class="radio-custom"></span>
+                                <span class="opcion-text">
+                                    <strong>Varias veces por semana</strong>
+                                    <span>Principalmente para redes sociales y consultas</span>
+                                </span>
+                            </label>
+                            <label class="opcion-radio">
+                                <input type="radio" name="p1" value="3">
+                                <span class="radio-custom"></span>
+                                <span class="opcion-text">
+                                    <strong>Ocasionalmente</strong>
+                                    <span>Solo cuando es necesario, con ayuda de otros</span>
+                                </span>
+                            </label>
+                            <label class="opcion-radio">
+                                <input type="radio" name="p1" value="4">
+                                <span class="radio-custom"></span>
+                                <span class="opcion-text">
+                                    <strong>Casi nunca</strong>
+                                    <span>No tengo acceso regular o no me siento cómodo</span>
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Pregunta 2 -->
+                    <div class="pregunta-card">
+                        <div class="pregunta-header">
+                            <span class="pregunta-number">2</span>
+                            <h4>¿Qué dispositivos usas regularmente?</h4>
+                        </div>
+                        <div class="opciones-checkbox">
+                            <label class="opcion-check">
+                                <input type="checkbox" name="p2" value="smartphone">
+                                <span class="check-custom"></span>
+                                <span class="opcion-text">
+                                    <strong>Teléfono inteligente</strong>
+                                    <span>Para redes sociales, mensajes y búsquedas</span>
+                                </span>
+                            </label>
+                            <label class="opcion-check">
+                                <input type="checkbox" name="p2" value="laptop">
+                                <span class="check-custom"></span>
+                                <span class="opcion-text">
+                                    <strong>Computadora/Laptop</strong>
+                                    <span>Para trabajo, estudios o tareas más complejas</span>
+                                </span>
+                            </label>
+                            <label class="opcion-check">
+                                <input type="checkbox" name="p2" value="tablet">
+                                <span class="check-custom"></span>
+                                <span class="opcion-text">
+                                    <strong>Tablet</strong>
+                                    <span>Para lectura, videos y aplicaciones</span>
+                                </span>
+                            </label>
+                            <label class="opcion-check">
+                                <input type="checkbox" name="p2" value="ninguno">
+                                <span class="check-custom"></span>
+                                <span class="opcion-text">
+                                    <strong>No uso dispositivos digitales</strong>
+                                    <span>Prefiero métodos tradicionales</span>
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Pregunta 3 -->
+                    <div class="pregunta-card">
+                        <div class="pregunta-header">
+                            <span class="pregunta-number">3</span>
+                            <h4>¿Cómo describirías tu habilidad para buscar información en internet?</h4>
+                        </div>
+                        <div class="opciones-grid">
+                            <label class="opcion-radio">
+                                <input type="radio" name="p3" value="1" required>
+                                <span class="radio-custom"></span>
+                                <span class="opcion-text">
+                                    <strong>Avanzada</strong>
+                                    <span>Uso operadores de búsqueda, filtros y fuentes confiables</span>
+                                </span>
+                            </label>
+                            <label class="opcion-radio">
+                                <input type="radio" name="p3" value="2">
+                                <span class="radio-custom"></span>
+                                <span class="opcion-text">
+                                    <strong>Intermedia</strong>
+                                    <span>Encuentro lo que necesito usando palabras clave básicas</span>
+                                </span>
+                            </label>
+                            <label class="opcion-radio">
+                                <input type="radio" name="p3" value="3">
+                                <span class="radio-custom"></span>
+                                <span class="opcion-text">
+                                    <strong>Básica</strong>
+                                    <span>A veces me cuesta encontrar lo que busco</span>
+                                </span>
+                            </label>
+                            <label class="opcion-radio">
+                                <input type="radio" name="p3" value="4">
+                                <span class="radio-custom"></span>
+                                <span class="opcion-text">
+                                    <strong>Principiante</strong>
+                                    <span>Necesito ayuda para buscar información en línea</span>
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Navegación -->
+                    <div class="step-navigation">
+                        <button type="button" class="btn btn--outline" disabled>
+                            <i class="fas fa-arrow-left"></i>
+                            Anterior
+                        </button>
+                        <div class="step-info">
+                            <span class="step-current">Paso 1 de 4</span>
+                            <span class="step-total">Habilidades Básicas</span>
+                        </div>
+                        <button type="submit" class="btn btn--primary">
+                            Siguiente
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Paso 2: Herramientas Digitales -->
+            <section class="diagnostico-step" id="step2">
+                <div class="step-header">
+                    <h3>Paso 2: Herramientas y Aplicaciones</h3>
+                    <p>Conoce tu nivel de experiencia con herramientas digitales comunes</p>
+                </div>
+
+                <form class="diagnostico-form" id="formStep2">
+                    <!-- Preguntas del paso 2... -->
+                    <div class="pregunta-card">
+                        <div class="pregunta-header">
+                            <span class="pregunta-number">4</span>
+                            <h4>¿Qué suite de oficina usas regularmente?</h4>
+                        </div>
+                        <div class="opciones-grid">
+                            <label class="opcion-radio">
+                                <input type="radio" name="p4" value="1" required>
+                                <span class="radio-custom"></span>
+                                <span class="opcion-text">
+                                    <strong>Google Workspace</strong>
+                                    <span>Docs, Sheets, Slides en la nube</span>
+                                </span>
+                            </label>
+                            <label class="opcion-radio">
+                                <input type="radio" name="p4" value="2">
+                                <span class="radio-custom"></span>
+                                <span class="opcion-text">
+                                    <strong>Microsoft Office</strong>
+                                    <span>Word, Excel, PowerPoint</span>
+                                </span>
+                            </label>
+                            <label class="opcion-radio">
+                                <input type="radio" name="p4" value="3">
+                                <span class="radio-custom"></span>
+                                <span class="opcion-text">
+                                    <strong>Otras herramientas</strong>
+                                    <span>Uso aplicaciones básicas o alternativas</span>
+                                </span>
+                            </label>
+                            <label class="opcion-radio">
+                                <input type="radio" name="p4" value="4">
+                                <span class="radio-custom"></span>
+                                <span class="opcion-text">
+                                    <strong>No uso estas herramientas</strong>
+                                    <span>No las necesito o no sé cómo usarlas</span>
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="step-navigation">
+                        <button type="button" class="btn btn--outline" onclick="DiagnosticoModule.previousStep()">
+                            <i class="fas fa-arrow-left"></i>
+                            Anterior
+                        </button>
+                        <div class="step-info">
+                            <span class="step-current">Paso 2 de 4</span>
+                            <span class="step-total">Herramientas Digitales</span>
+                        </div>
+                        <button type="submit" class="btn btn--primary">
+                            Siguiente
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Paso 3: Seguridad y Comercio -->
+            <section class="diagnostico-step" id="step3">
+                <div class="step-header">
+                    <h3>Paso 3: Seguridad Digital y Comercio Electrónico</h3>
+                    <p>Evalúa tus conocimientos sobre seguridad en línea y transacciones digitales</p>
+                </div>
+
+                <form class="diagnostico-form" id="formStep3">
+                    <!-- Preguntas del paso 3... -->
+                    <div class="pregunta-card">
+                        <div class="pregunta-header">
+                            <span class="pregunta-number">5</span>
+                            <h4>¿Cómo proteges tu información personal en línea?</h4>
+                        </div>
+                        <div class="opciones-checkbox">
+                            <label class="opcion-check">
+                                <input type="checkbox" name="p5" value="passwords">
+                                <span class="check-custom"></span>
+                                <span class="opcion-text">
+                                    <strong>Contraseñas seguras</strong>
+                                    <span>Uso contraseñas diferentes y complejas</span>
+                                </span>
+                            </label>
+                            <label class="opcion-check">
+                                <input type="checkbox" name="p5" value="2fa">
+                                <span class="check-custom"></span>
+                                <span class="opcion-text">
+                                    <strong>Autenticación de dos factores</strong>
+                                    <span>Activado en mis cuentas importantes</span>
+                                </span>
+                            </label>
+                            <label class="opcion-check">
+                                <input type="checkbox" name="p5" value="privacy">
+                                <span class="check-custom"></span>
+                                <span class="opcion-text">
+                                    <strong>Configuración de privacidad</strong>
+                                    <span>Reviso y ajusto la privacidad en redes sociales</span>
+                                </span>
+                            </label>
+                            <label class="opcion-check">
+                                <input type="checkbox" name="p5" value="none">
+                                <span class="check-custom"></span>
+                                <span class="opcion-text">
+                                    <strong>No tomo medidas específicas</strong>
+                                    <span>Confío en la seguridad básica</span>
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="step-navigation">
+                        <button type="button" class="btn btn--outline" onclick="DiagnosticoModule.previousStep()">
+                            <i class="fas fa-arrow-left"></i>
+                            Anterior
+                        </button>
+                        <div class="step-info">
+                            <span class="step-current">Paso 3 de 4</span>
+                            <span class="step-total">Seguridad & Comercio</span>
+                        </div>
+                        <button type="submit" class="btn btn--primary">
+                            Finalizar Diagnóstico
+                            <i class="fas fa-check"></i>
+                        </button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Paso 4: Resultados -->
+            <section class="diagnostico-step" id="step4">
+                <div class="resultados-container">
+                    <div class="resultados-header">
+                        <div class="resultados-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <h2>¡Diagnóstico Completado!</h2>
+                        <p>Basado en tus respuestas, hemos analizado tu nivel de habilidades digitales</p>
+                    </div>
+
+                    <div class="resultados-grid">
+                        <!-- Nivel General -->
+                        <div class="resultado-card resultado-card--main">
+                            <h3>Tu Nivel Digital</h3>
+                            <div class="nivel-indicador">
+                                <div class="nivel-circulo" data-nivel="intermedio">
+                                    <span>Intermedio</span>
+                                </div>
+                            </div>
+                            <p>Tienes buenas bases digitales con oportunidades de crecimiento en áreas específicas</p>
+                        </div>
+
+                        <!-- Habilidades por Categoría -->
+                        <div class="resultado-card">
+                            <h4>Habilidades Básicas</h4>
+                            <div class="habilidad-progress">
+                                <div class="progress-info">
+                                    <span>Nivel: Intermedio</span>
+                                    <span>75%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-bar__fill" style="width: 75%"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="resultado-card">
+                            <h4>Herramientas Digitales</h4>
+                            <div class="habilidad-progress">
+                                <div class="progress-info">
+                                    <span>Nivel: Básico</span>
+                                    <span>60%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-bar__fill" style="width: 60%"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="resultado-card">
+                            <h4>Seguridad Digital</h4>
+                            <div class="habilidad-progress">
+                                <div class="progress-info">
+                                    <span>Nivel: Intermedio</span>
+                                    <span>70%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-bar__fill" style="width: 70%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recomendaciones -->
+                    <div class="recomendaciones-section">
+                        <h3>Tu Ruta de Aprendizaje Personalizada</h3>
+                        <div class="recomendaciones-grid">
+                            <div class="recomendacion-item">
+                                <div class="recomendacion-priority">Prioridad Alta</div>
+                                <h4>Herramientas de Productividad</h4>
+                                <p>Mejora tu eficiencia con suites ofimáticas y herramientas colaborativas</p>
+                                <ul class="recomendacion-modulos">
+                                    <li>Google Workspace Essentials</li>
+                                    <li>Microsoft Office Básico</li>
+                                    <li>Herramientas Colaborativas</li>
+                                </ul>
+                                <button class="btn btn--primary btn--small">
+                                    Comenzar Módulo
+                                </button>
+                            </div>
+
+                            <div class="recomendacion-item">
+                                <div class="recomendacion-priority">Prioridad Media</div>
+                                <h4>Seguridad Digital Avanzada</h4>
+                                <p>Profundiza en protección de datos y navegación segura</p>
+                                <ul class="recomendacion-modulos">
+                                    <li>Contraseñas y Autenticación</li>
+                                    <li>Privacidad en Redes Sociales</li>
+                                </ul>
+                                <button class="btn btn--outline btn--small">
+                                    Explorar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Acciones Finales -->
+                    <div class="resultados-actions">
+                        <button class="btn btn--primary" onclick="DiagnosticoModule.verRutaCompleta()">
+                            <i class="fas fa-route"></i>
+                            Ver Mi Ruta Completa
+                        </button>
+                        <button class="btn btn--outline" onclick="DiagnosticoModule.volverAlDashboard()">
+                            <i class="fas fa-home"></i>
+                            Volver al Dashboard
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Scripts -->
+    <script src="diagnostico.js"></script>
+</body>
+</html>

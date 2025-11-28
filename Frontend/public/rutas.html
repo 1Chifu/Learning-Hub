@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Ruta de Aprendizaje | MicroLearn Junín</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="rutas.css">
+</head>
+<body class="rutas-page">
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__content">
+                <a href="dashboard.html" class="logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <h1>MicroLearn Junín</h1>
+                        <span class="logo__subtitle">Mi Ruta de Aprendizaje</span>
+                    </div>
+                </a>
+                
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="dashboard.html" class="nav__link">Dashboard</a></li>
+                        <li class="nav__item"><a href="modulos.html" class="nav__link">Módulos</a></li>
+                        <li class="nav__item"><a href="diagnostico.html" class="btn btn--secondary">Realizar Diagnóstico</a></li>
+                    </ul>   
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main class="rutas-main">
+        <div class="container">
+            <!-- Header de la Ruta -->
+            <section class="ruta-header">
+                <div class="ruta-info">
+                    <h1>Tu Ruta de Aprendizaje Personalizada</h1>
+                    <p>Basada en tu diagnóstico y objetivos de aprendizaje. Creada por nuestro sistema de IA.</p>
+                    <div class="ruta-meta">
+                        <div class="meta-item">
+                            <i class="fas fa-robot"></i>
+                            <span>Generada por IA</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-sync-alt"></i>
+                            <span>Se actualiza automáticamente</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fas fa-bullseye"></i>
+                            <span>Alcanza tus objetivos en 8 semanas</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="ruta-stats">
+                    <div class="stat-card">
+                        <div class="stat-value">65%</div>
+                        <div class="stat-label">Progreso Total</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">12/18</div>
+                        <div class="stat-label">Módulos Completados</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">3</div>
+                        <div class="stat-label">Módulos Activos</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Navegación de Rutas -->
+            <section class="ruta-navigation">
+                <div class="ruta-tabs">
+                    <button class="ruta-tab active" data-tab="ruta-actual">Ruta Actual</button>
+                    <button class="ruta-tab" data-tab="ruta-completa">Ruta Completa</button>
+                    <button class="ruta-tab" data-tab="objetivos">Mis Objetivos</button>
+                </div>
+            </section>
+
+            <!-- Ruta Actual -->
+            <section class="ruta-content active" id="ruta-actual">
+                <!-- Módulo Actual -->
+                <div class="seccion-ruta">
+                    <div class="seccion-header">
+                        <h2>Tu Módulo Actual</h2>
+                        <span class="seccion-badge">En Progreso</span>
+                    </div>
+                    <div class="modulo-destacado">
+                        <div class="modulo-header">
+                            <div class="modulo-info">
+                                <h3>Marketing Digital para Emprendedores</h3>
+                                <p>Aprende a promocionar tu negocio en redes sociales y herramientas digitales.</p>
+                                <div class="modulo-meta">
+                                    <span class="modulo-nivel modulo-nivel--intermedio">Intermedio</span>
+                                    <span class="modulo-duracion">
+                                        <i class="fas fa-clock"></i>
+                                        45 minutos
+                                    </span>
+                                    <span class="modulo-lecciones">
+                                        <i class="fas fa-play-circle"></i>
+                                        7 lecciones
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="modulo-progress">
+                                <div class="progress-circle" data-progress="40">
+                                    <span>40%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="modulo-actions">
+                            <button class="btn btn--primary">
+                                <i class="fas fa-play"></i>
+                                Continuar Aprendiendo
+                            </button>
+                            <button class="btn btn--outline">
+                                <i class="fas fa-info-circle"></i>
+                                Ver Detalles
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Próximos Módulos -->
+                <div class="seccion-ruta">
+                    <div class="seccion-header">
+                        <h2>Próximos en tu Ruta</h2>
+                        <span class="seccion-subtitle">Recomendados por IA basado en tu progreso</span>
+                    </div>
+                    <div class="proximos-modulos">
+                        <div class="proximo-modulo">
+                            <div class="proximo-indicador">Siguiente</div>
+                            <div class="proximo-content">
+                                <h4>Gestión de Redes Sociales</h4>
+                                <p>Aprende a gestionar eficientemente múltiples redes sociales para tu negocio</p>
+                                <div class="proximo-meta">
+                                    <span class="modulo-nivel modulo-nivel--intermedio">Intermedio</span>
+                                    <span class="modulo-duracion">35 min</span>
+                                </div>
+                            </div>
+                            <div class="proximo-actions">
+                                <button class="btn btn--outline btn--small" disabled>
+                                    Disponible pronto
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="proximo-modulo">
+                            <div class="proximo-indicador">Después</div>
+                            <div class="proximo-content">
+                                <h4>Análisis de Datos Básico</h4>
+                                <p>Introducción al análisis de datos para toma de decisiones informadas</p>
+                                <div class="proximo-meta">
+                                    <span class="modulo-nivel modulo-nivel--avanzado">Avanzado</span>
+                                    <span class="modulo-duracion">50 min</span>
+                                </div>
+                            </div>
+                            <div class="proximo-actions">
+                                <button class="btn btn--outline btn--small" disabled>
+                                    Disponible pronto
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recomendaciones IA -->
+                <div class="seccion-ruta">
+                    <div class="seccion-header">
+                        <h2>Recomendaciones de IA</h2>
+                        <span class="seccion-subtitle">Sugerencias basadas en tu estilo de aprendizaje</span>
+                    </div>
+                    <div class="recomendaciones-ia">
+                        <div class="recomendacion-ia">
+                            <div class="recomendacion-badge">
+                                <i class="fas fa-robot"></i>
+                                Recomendación IA
+                            </div>
+                            <h4>Considera tomar "Herramientas de Productividad" primero</h4>
+                            <p>Basado en tu progreso, este módulo te ayudará a optimizar tu tiempo antes de continuar con temas más complejos.</p>
+                            <div class="recomendacion-actions">
+                                <button class="btn btn--primary btn--small">
+                                    Ver Módulo
+                                </button>
+                                <span class="recomendacion-confidence">85% de relevancia</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Ruta Completa -->
+            <section class="ruta-content" id="ruta-completa">
+                <div class="ruta-timeline">
+                    <!-- Fase 1 -->
+                    <div class="fase-ruta">
+                        <div class="fase-header">
+                            <div class="fase-info">
+                                <h3>Fase 1: Fundamentos Digitales</h3>
+                                <span class="fase-progress">Completado 100%</span>
+                            </div>
+                            <div class="fase-estado fase-estado--completado">
+                                <i class="fas fa-check"></i>
+                                Completado
+                            </div>
+                        </div>
+                        <div class="modulos-fase">
+                            <div class="modulo-item modulo-item--completado">
+                                <div class="modulo-check">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="modulo-content">
+                                    <h4>Introducción al Mundo Digital</h4>
+                                    <p>Conceptos básicos de internet y dispositivos digitales</p>
+                                    <div class="modulo-meta">
+                                        <span class="modulo-nivel modulo-nivel--basico">Básico</span>
+                                        <span class="modulo-duracion">25 min</span>
+                                        <span class="modulo-puntuacion">95%</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="modulo-item modulo-item--completado">
+                                <div class="modulo-check">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="modulo-content">
+                                    <h4>Navegación y Búsqueda Efectiva</h4>
+                                    <p>Cómo encontrar información confiable en internet</p>
+                                    <div class="modulo-meta">
+                                        <span class="modulo-nivel modulo-nivel--basico">Básico</span>
+                                        <span class="modulo-duracion">30 min</span>
+                                        <span class="modulo-puntuacion">88%</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Fase 2 -->
+                    <div class="fase-ruta">
+                        <div class="fase-header">
+                            <div class="fase-info">
+                                <h3>Fase 2: Herramientas Esenciales</h3>
+                                <span class="fase-progress">Completado 80%</span>
+                            </div>
+                            <div class="fase-estado fase-estado--progreso">
+                                <i class="fas fa-sync-alt"></i>
+                                En Progreso
+                            </div>
+                        </div>
+                        <div class="modulos-fase">
+                            <div class="modulo-item modulo-item--completado">
+                                <div class="modulo-check">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                                <div class="modulo-content">
+                                    <h4>Comunicación Digital</h4>
+                                    <p>Email profesional y herramientas de comunicación</p>
+                                    <div class="modulo-meta">
+                                        <span class="modulo-nivel modulo-nivel--intermedio">Intermedio</span>
+                                        <span class="modulo-duracion">35 min</span>
+                                        <span class="modulo-puntuacion">92%</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="modulo-item modulo-item--activo">
+                                <div class="modulo-check">
+                                    <i class="fas fa-play"></i>
+                                </div>
+                                <div class="modulo-content">
+                                    <h4>Marketing Digital para Emprendedores</h4>
+                                    <p>Promoción de negocios en redes sociales</p>
+                                    <div class="modulo-meta">
+                                        <span class="modulo-nivel modulo-nivel--intermedio">Intermedio</span>
+                                        <span class="modulo-duracion">45 min</span>
+                                        <span class="modulo-progress">40% completado</span>
+                                    </div>
+                                </div>
+                                <div class="modulo-actions">
+                                    <button class="btn btn--primary btn--small">
+                                        Continuar
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="modulo-item modulo-item--pendiente">
+                                <div class="modulo-check">
+                                    <i class="fas fa-lock"></i>
+                                </div>
+                                <div class="modulo-content">
+                                    <h4>Gestión de Redes Sociales</h4>
+                                    <p>Gestión eficiente de múltiples plataformas</p>
+                                    <div class="modulo-meta">
+                                        <span class="modulo-nivel modulo-nivel--intermedio">Intermedio</span>
+                                        <span class="modulo-duracion">35 min</span>
+                                        <span class="modulo-estado">Próximamente</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Fase 3 -->
+                    <div class="fase-ruta">
+                        <div class="fase-header">
+                            <div class="fase-info">
+                                <h3>Fase 3: Especialización Avanzada</h3>
+                                <span class="fase-progress">Por comenzar</span>
+                            </div>
+                            <div class="fase-estado fase-estado--pendiente">
+                                <i class="fas fa-clock"></i>
+                                Próximamente
+                            </div>
+                        </div>
+                        <div class="modulos-fase">
+                            <div class="modulo-item modulo-item--bloqueado">
+                                <div class="modulo-check">
+                                    <i class="fas fa-lock"></i>
+                                </div>
+                                <div class="modulo-content">
+                                    <h4>Análisis de Datos Básico</h4>
+                                    <p>Introducción al análisis de datos para decisiones</p>
+                                    <div class="modulo-meta">
+                                        <span class="modulo-nivel modulo-nivel--avanzado">Avanzado</span>
+                                        <span class="modulo-duracion">50 min</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="modulo-item modulo-item--bloqueado">
+                                <div class="modulo-check">
+                                    <i class="fas fa-lock"></i>
+                                </div>
+                                <div class="modulo-content">
+                                    <h4>Automatización de Procesos</h4>
+                                    <p>Automatiza tareas repetitivas con herramientas digitales</p>
+                                    <div class="modulo-meta">
+                                        <span class="modulo-nivel modulo-nivel--avanzado">Avanzado</span>
+                                        <span class="modulo-duracion">40 min</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Objetivos -->
+            <section class="ruta-content" id="objetivos">
+                <div class="objetivos-container">
+                    <div class="objetivos-header">
+                        <h2>Mis Objetivos de Aprendizaje</h2>
+                        <p>Estos objetivos guían tu ruta personalizada y se ajustan según tu progreso</p>
+                    </div>
+
+                    <div class="objetivos-grid">
+                        <div class="objetivo-card objetivo-card--completado">
+                            <div class="objetivo-icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <h3>Comprender Conceptos Digitales Básicos</h3>
+                            <p>Dominar los fundamentos de internet y dispositivos digitales</p>
+                            <div class="objetivo-progress">
+                                <span>Completado</span>
+                                <div class="progress-bar">
+                                    <div class="progress-bar__fill" style="width: 100%"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="objetivo-card objetivo-card--progreso">
+                            <div class="objetivo-icon">
+                                <i class="fas fa-sync-alt"></i>
+                            </div>
+                            <h3>Manejar Herramientas de Productividad</h3>
+                            <p>Usar eficientemente suites ofimáticas y herramientas colaborativas</p>
+                            <div class="objetivo-progress">
+                                <span>65% completado</span>
+                                <div class="progress-bar">
+                                    <div class="progress-bar__fill" style="width: 65%"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="objetivo-card objetivo-card--pendiente">
+                            <div class="objetivo-icon">
+                                <i class="fas fa-bullseye"></i>
+                            </div>
+                            <h3>Desarrollar Habilidades de Marketing Digital</h3>
+                            <p>Promocionar efectivamente productos o servicios en línea</p>
+                            <div class="objetivo-progress">
+                                <span>40% completado</span>
+                                <div class="progress-bar">
+                                    <div class="progress-bar__fill" style="width: 40%"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="objetivo-card objetivo-card--futuro">
+                            <div class="objetivo-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h3>Analizar Datos para Toma de Decisiones</h3>
+                            <p>Interpretar datos y métricas para optimizar estrategias</p>
+                            <div class="objetivo-progress">
+                                <span>Por comenzar</span>
+                                <div class="progress-bar">
+                                    <div class="progress-bar__fill" style="width: 0%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="objetivos-ia">
+                        <div class="ia-recomendacion">
+                            <div class="ia-header">
+                                <i class="fas fa-robot"></i>
+                                <h4>Recomendación de IA</h4>
+                            </div>
+                            <p>Basado en tu progreso, te recomendamos enfocarte en completar "Marketing Digital" antes de avanzar a temas más complejos. Esto optimizará tu tiempo de aprendizaje.</p>
+                            <div class="ia-confidence">
+                                <span>Confianza de la recomendación: 78%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="rutas.js"></script>
+</body>
+</html>

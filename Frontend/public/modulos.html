@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Módulos de Aprendizaje | MicroLearn Junín</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="modulos.css">
+</head>
+<body class="modulos-page">
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__content">
+                <a href="dashboard.html" class="logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <div>
+                        <h1>MicroLearn Junín</h1>
+                        <span class="logo__subtitle">Catálogo de Módulos</span>
+                    </div>
+                </a>
+                
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="dashboard.html" class="nav__link">Dashboard</a></li>
+                        <li class="nav__item"><a href="rutas-aprendizaje.html" class="nav__link">Mi Ruta</a></li>
+                        <li class="nav__item"><a href="diagnostico.html" class="btn btn--secondary">Realizar Diagnóstico</a></li>
+                    </ul>   
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main class="modulos-main">
+        <div class="container">
+            <!-- Header y Filtros -->
+            <section class="modulos-header">
+                <div class="header-content">
+                    <h1>Explora Todos los Módulos</h1>
+                    <p>Descubre contenido diseñado para mejorar tus habilidades digitales. Filtra por categoría, nivel o estado.</p>
+                </div>
+                
+                <div class="header-actions">
+                    <div class="search-modules">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="searchModules" placeholder="Buscar módulos...">
+                    </div>
+                    <button class="btn btn--outline" id="filterToggle">
+                        <i class="fas fa-filter"></i>
+                        Filtros
+                    </button>
+                </div>
+            </section>
+
+            <!-- Filtros Avanzados -->
+            <section class="filters-panel" id="filtersPanel">
+                <div class="filters-grid">
+                    <div class="filter-group">
+                        <label>Categoría</label>
+                        <select id="filterCategory">
+                            <option value="">Todas las categorías</option>
+                            <option value="fundamentos">Fundamentos Digitales</option>
+                            <option value="herramientas">Herramientas de Productividad</option>
+                            <option value="marketing">Marketing Digital</option>
+                            <option value="seguridad">Seguridad Digital</option>
+                            <option value="datos">Análisis de Datos</option>
+                            <option value="emprendimiento">Emprendimiento Digital</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label>Nivel de Dificultad</label>
+                        <select id="filterLevel">
+                            <option value="">Todos los niveles</option>
+                            <option value="basico">Básico</option>
+                            <option value="intermedio">Intermedio</option>
+                            <option value="avanzado">Avanzado</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label>Estado</label>
+                        <select id="filterStatus">
+                            <option value="">Todos los estados</option>
+                            <option value="disponible">Disponible</option>
+                            <option value="en-progreso">En Progreso</option>
+                            <option value="completado">Completado</option>
+                            <option value="recomendado">Recomendado</option>
+                        </select>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label>Duración</label>
+                        <select id="filterDuration">
+                            <option value="">Cualquier duración</option>
+                            <option value="corto">Corto (1-15 min)</option>
+                            <option value="medio">Medio (15-30 min)</option>
+                            <option value="largo">Largo (30+ min)</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="filter-actions">
+                    <button class="btn btn--primary" id="applyFilters">
+                        Aplicar Filtros
+                    </button>
+                    <button class="btn btn--outline" id="clearFilters">
+                        Limpiar Filtros
+                    </button>
+                </div>
+            </section>
+
+            <!-- Estadísticas Rápidas -->
+            <section class="modules-stats">
+                <div class="stat-item">
+                    <div class="stat-value">45</div>
+                    <div class="stat-label">Módulos Disponibles</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">12</div>
+                    <div class="stat-label">Completados por Ti</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">8</div>
+                    <div class="stat-label">Recomendados para Ti</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">65%</div>
+                    <div class="stat-label">Progreso Promedio</div>
+                </div>
+            </section>
+
+            <!-- Módulos Recomendados por IA -->
+            <section class="recommended-section">
+                <div class="section-header">
+                    <h2>Recomendados para Ti</h2>
+                    <div class="section-subtitle">
+                        <i class="fas fa-robot"></i>
+                        <span>Seleccionados por IA basado en tu progreso y objetivos</span>
+                    </div>
+                </div>
+                
+                <div class="modules-grid">
+                    <!-- Módulo Recomendado 1 -->
+                    <div class="module-card module-card--recommended">
+                        <div class="module-badge module-badge--ia">
+                            <i class="fas fa-robot"></i>
+                            Recomendación IA
+                        </div>
+                        <div class="module-header">
+                            <h3>Herramientas de Productividad</h3>
+                            <p class="module-description">Optimiza tu tiempo con suites ofimáticas y herramientas colaborativas esenciales.</p>
+                        </div>
+                        
+                        <div class="module-meta">
+                            <span class="module-category">Herramientas</span>
+                            <span class="module-level module-level--intermedio">Intermedio</span>
+                            <span class="module-duration">
+                                <i class="fas fa-clock"></i>
+                                25 min
+                            </span>
+                        </div>
+                        
+                        <div class="module-progress">
+                            <div class="progress-info">
+                                <span>Relevancia: 92%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-bar__fill" style="width: 92%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="module-ia-insight">
+                            <i class="fas fa-lightbulb"></i>
+                            <span>Basado en tu interés en optimizar tiempo de trabajo</span>
+                        </div>
+                        
+                        <div class="module-actions">
+                            <button class="btn btn--primary btn--small">
+                                <i class="fas fa-play"></i>
+                                Comenzar
+                            </button>
+                            <button class="btn btn--outline btn--small">
+                                <i class="fas fa-info-circle"></i>
+                                Detalles
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Módulo Recomendado 2 -->
+                    <div class="module-card module-card--recommended">
+                        <div class="module-badge module-badge--ia">
+                            <i class="fas fa-robot"></i>
+                            Recomendación IA
+                        </div>
+                        <div class="module-header">
+                            <h3>Seguridad Digital Avanzada</h3>
+                            <p class="module-description">Protege tu información personal y empresarial con prácticas avanzadas de seguridad.</p>
+                        </div>
+                        
+                        <div class="module-meta">
+                            <span class="module-category">Seguridad</span>
+                            <span class="module-level module-level--intermedio">Intermedio</span>
+                            <span class="module-duration">
+                                <i class="fas fa-clock"></i>
+                                30 min
+                            </span>
+                        </div>
+                        
+                        <div class="module-progress">
+                            <div class="progress-info">
+                                <span>Relevancia: 85%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-bar__fill" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="module-ia-insight">
+                            <i class="fas fa-lightbulb"></i>
+                            <span>Complementa tu conocimiento actual en seguridad básica</span>
+                        </div>
+                        
+                        <div class="module-actions">
+                            <button class="btn btn--primary btn--small">
+                                <i class="fas fa-play"></i>
+                                Comenzar
+                            </button>
+                            <button class="btn btn--outline btn--small">
+                                <i class="fas fa-info-circle"></i>
+                                Detalles
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Todos los Módulos -->
+            <section class="all-modules-section">
+                <div class="section-header">
+                    <h2>Todos los Módulos Disponibles</h2>
+                    <div class="view-controls">
+                        <button class="view-btn active" data-view="grid">
+                            <i class="fas fa-th"></i>
+                        </button>
+                        <button class="view-btn" data-view="list">
+                            <i class="fas fa-list"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="modules-container modules-view-grid" id="modulesContainer">
+                    <!-- Módulo en Progreso -->
+                    <div class="module-card module-card--progress">
+                        <div class="module-badge module-badge--progress">
+                            <i class="fas fa-sync-alt"></i>
+                            En Progreso
+                        </div>
+                        <div class="module-header">
+                            <h3>Marketing Digital para Emprendedores</h3>
+                            <p class="module-description">Aprende a promocionar tu negocio en redes sociales y herramientas digitales efectivamente.</p>
+                        </div>
+                        
+                        <div class="module-meta">
+                            <span class="module-category">Marketing</span>
+                            <span class="module-level module-level--intermedio">Intermedio</span>
+                            <span class="module-duration">
+                                <i class="fas fa-clock"></i>
+                                45 min
+                            </span>
+                        </div>
+                        
+                        <div class="module-progress">
+                            <div class="progress-info">
+                                <span>40% completado</span>
+                                <span>3/7 lecciones</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-bar__fill" style="width: 40%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="module-actions">
+                            <button class="btn btn--primary btn--small">
+                                <i class="fas fa-play"></i>
+                                Continuar
+                            </button>
+                            <button class="btn btn--outline btn--small">
+                                <i class="fas fa-chart-line"></i>
+                                Progreso
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Módulo Completado -->
+                    <div class="module-card module-card--completed">
+                        <div class="module-badge module-badge--completed">
+                            <i class="fas fa-check-circle"></i>
+                            Completado
+                        </div>
+                        <div class="module-header">
+                            <h3>Comercio Electrónico Básico</h3>
+                            <p class="module-description">Fundamentos para crear y gestionar una tienda online exitosa.</p>
+                        </div>
+                        
+                        <div class="module-meta">
+                            <span class="module-category">Emprendimiento</span>
+                            <span class="module-level module-level--intermedio">Intermedio</span>
+                            <span class="module-duration">
+                                <i class="fas fa-clock"></i>
+                                35 min
+                            </span>
+                        </div>
+                        
+                        <div class="module-progress">
+                            <div class="progress-info">
+                                <span>Completado</span>
+                                <span class="module-score">95%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-bar__fill" style="width: 100%"></div>
+                            </div>
+                        </div>
+                        
+                        <div class="module-actions">
+                            <button class="btn btn--outline btn--small">
+                                <i class="fas fa-redo"></i>
+                                Repasar
+                            </button>
+                            <button class="btn btn--outline btn--small">
+                                <i class="fas fa-certificate"></i>
+                                Certificado
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Módulo Disponible -->
+                    <div class="module-card">
+                        <div class="module-badge module-badge--available">
+                            <i class="fas fa-unlock"></i>
+                            Disponible
+                        </div>
+                        <div class="module-header">
+                            <h3>Gestión de Redes Sociales</h3>
+                            <p class="module-description">Aprende a gestionar eficientemente múltiples redes sociales para tu negocio.</p>
+                        </div>
+                        
+                        <div class="module-meta">
+                            <span class="module-category">Marketing</span>
+                            <span class="module-level module-level--intermedio">Intermedio</span>
+                            <span class="module-duration">
+                                <i class="fas fa-clock"></i>
+                                35 min
+                            </span>
+                        </div>
+                        
+                        <div class="module-stats">
+                            <div class="stat">
+                                <i class="fas fa-users"></i>
+                                <span>1,245 estudiantes</span>
+                            </div>
+                            <div class="stat">
+                                <i class="fas fa-star"></i>
+                                <span>4.8/5</span>
+                            </div>
+                        </div>
+                        
+                        <div class="module-actions">
+                            <button class="btn btn--primary btn--small">
+                                <i class="fas fa-play"></i>
+                                Comenzar
+                            </button>
+                            <button class="btn btn--outline btn--small">
+                                <i class="fas fa-info-circle"></i>
+                                Vista Previa
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Módulo Bloqueado -->
+                    <div class="module-card module-card--locked">
+                        <div class="module-badge module-badge--locked">
+                            <i class="fas fa-lock"></i>
+                            Próximamente
+                        </div>
+                        <div class="module-header">
+                            <h3>Análisis de Datos Básico</h3>
+                            <p class="module-description">Introducción al análisis de datos para toma de decisiones informadas en tu negocio.</p>
+                        </div>
+                        
+                        <div class="module-meta">
+                            <span class="module-category">Datos</span>
+                            <span class="module-level module-level--avanzado">Avanzado</span>
+                            <span class="module-duration">
+                                <i class="fas fa-clock"></i>
+                                50 min
+                            </span>
+                        </div>
+                        
+                        <div class="module-requirements">
+                            <h4>Requisitos previos:</h4>
+                            <ul>
+                                <li>Marketing Digital para Emprendedores</li>
+                                <li>Gestión de Redes Sociales</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="module-actions">
+                            <button class="btn btn--outline btn--small" disabled>
+                                <i class="fas fa-lock"></i>
+                                Bloqueado
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Más módulos... -->
+                    <div class="module-card">
+                        <div class="module-badge module-badge--available">
+                            <i class="fas fa-unlock"></i>
+                            Disponible
+                        </div>
+                        <div class="module-header">
+                            <h3>Introducción al Mundo Digital</h3>
+                            <p class="module-description">Conceptos fundamentales de internet, dispositivos y navegación segura.</p>
+                        </div>
+                        
+                        <div class="module-meta">
+                            <span class="module-category">Fundamentos</span>
+                            <span class="module-level module-level--basico">Básico</span>
+                            <span class="module-duration">
+                                <i class="fas fa-clock"></i>
+                                25 min
+                            </span>
+                        </div>
+                        
+                        <div class="module-actions">
+                            <button class="btn btn--primary btn--small">
+                                <i class="fas fa-play"></i>
+                                Comenzar
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="module-card">
+                        <div class="module-badge module-badge--available">
+                            <i class="fas fa-unlock"></i>
+                            Disponible
+                        </div>
+                        <div class="module-header">
+                            <h3>Comunicación Digital Efectiva</h3>
+                            <p class="module-description">Mejora tu comunicación profesional por email y herramientas colaborativas.</p>
+                        </div>
+                        
+                        <div class="module-meta">
+                            <span class="module-category">Herramientas</span>
+                            <span class="module-level module-level--basico">Básico</span>
+                            <span class="module-duration">
+                                <i class="fas fa-clock"></i>
+                                30 min
+                            </span>
+                        </div>
+                        
+                        <div class="module-actions">
+                            <button class="btn btn--primary btn--small">
+                                <i class="fas fa-play"></i>
+                                Comenzar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Paginación -->
+                <div class="pagination">
+                    <button class="pagination-btn pagination-prev" disabled>
+                        <i class="fas fa-chevron-left"></i>
+                        Anterior
+                    </button>
+                    <div class="pagination-pages">
+                        <button class="pagination-page active">1</button>
+                        <button class="pagination-page">2</button>
+                        <button class="pagination-page">3</button>
+                        <span class="pagination-ellipsis">...</span>
+                        <button class="pagination-page">8</button>
+                    </div>
+                    <button class="pagination-btn pagination-next">
+                        Siguiente
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Categorías Populares -->
+            <section class="categories-section">
+                <div class="section-header">
+                    <h2>Explora por Categorías</h2>
+                    <p>Encuentra módulos organizados por áreas de conocimiento</p>
+                </div>
+                
+                <div class="categories-grid">
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3>Fundamentos Digitales</h3>
+                        <p>Conceptos básicos y esenciales para comenzar</p>
+                        <span class="category-count">8 módulos</span>
+                    </div>
+                    
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3>Herramientas de Productividad</h3>
+                        <p>Software y apps para optimizar tu trabajo</p>
+                        <span class="category-count">12 módulos</span>
+                    </div>
+                    
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-share-alt"></i>
+                        </div>
+                        <h3>Marketing Digital</h3>
+                        <p>Promoción y crecimiento en medios digitales</p>
+                        <span class="category-count">10 módulos</span>
+                    </div>
+                    
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Seguridad Digital</h3>
+                        <p>Protección de datos y navegación segura</p>
+                        <span class="category-count">6 módulos</span>
+                    </div>
+                    
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <h3>Análisis de Datos</h3>
+                        <p>Interpretación y uso de datos para decisiones</p>
+                        <span class="category-count">5 módulos</span>
+                    </div>
+                    
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3>Emprendimiento Digital</h3>
+                        <p>Herramientas para emprender en internet</p>
+                        <span class="category-count">4 módulos</span>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="modulos.js"></script>
+</body>
+</html>
